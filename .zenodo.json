@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Abate's Open Problem (OP15) on Topological Conjugacy of Parabolic Germs (arXiv:1107.4876v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) negative resolution of Open Problem (OP15) (Section 2.5, lines 1114–1121) of Marco Abate, Open problems in local discrete holomorphic dynamics (arXiv:1107.4876v1, ARXM-30050).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1107.4876",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
