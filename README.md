@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4739](https://img.shields.io/badge/unsolved--science-PR%20%234739-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4739)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990772.svg)](https://doi.org/10.5281/zenodo.24990772)
+[![Verify Lean 4](https://github.com/sntntHb/abate-op15-counterexample-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/abate-op15-counterexample-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) negative resolution of **Open Problem (OP15)** (Section 2.5, lines 1114–1121) of Marco Abate, *Open problems in local discrete holomorphic dynamics* (`arXiv:1107.4876v1`, `ARXM-30050`).
 
